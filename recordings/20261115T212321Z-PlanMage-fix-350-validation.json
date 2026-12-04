@@ -14,7 +14,7 @@
   "fixed_source_sha256": "0f2e003f988fba56929f259f6098d356ec12c0ec024419750937a13a7dce5d58",
   "fixed_binary_sha256": "27f5646114167cbb080eb20f95227097a36b77b6c86cca8feec4f4766b12526a",
   "frozen_executables_local_only": true,
-  "fix_pr": "https://github.com/diegoami/borg-reborn-rs/pull/355",
+  "fix_pr": "https://github.com/diegoami/Parametrized-Borg/pull/355",
   "recorder_pr": "https://github.com/diegoami/angband-recorder/pull/7",
   "files": 767
 }
