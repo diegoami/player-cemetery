@@ -19,7 +19,7 @@
   "replay_verified": true,
   "final_save_and_core_trace_byte_identical": true,
   "death_report": "../deaths/20261115T212725Z-PlanMage-wild-cat/report.md",
-  "issue": "https://github.com/diegoami/borg-reborn-rs/issues/350",
+  "issue": "https://github.com/diegoami/Parametrized-Borg/issues/350",
   "restore": "Extract ZIP. Frozen matching game/recorder executables are required; their hashes and original launch paths are retained. This is a borg-reborn-rs archive, not the borg-rs cemetery_publish.py import schema. Replays use copied profiles and preserved starting saves; never overwrite original evidence.",
   "excluded_binaries": "Frozen runtime/game and recorder remain local in the complete raw session runtime directory."
 }
